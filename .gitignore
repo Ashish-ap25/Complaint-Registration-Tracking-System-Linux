@@ -1,0 +1,8 @@
+data/
+config/
+logs/
+backup/
+exports/
+run/
+bin/
+*.zip
